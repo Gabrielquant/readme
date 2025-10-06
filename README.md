@@ -18,12 +18,10 @@ Atualmente, atuo no aprimoramento de soluções que envolvem integrações entre
 </p>
 
 <p align="left">
-  <a href="#" title="Gmail">
+  <a href="mailto:gabriel.ferreiraa023@gmail.com" title="Gmail">
   <img src="https://img.shields.io/badge/-Gmail-FF0000?style=flat-square&labelColor=FF0000&logo=gmail&logoColor=white&link=LINK-DO-SEU-GMAIL" alt="Gmail"/></a>
-  <a href="#" title="LinkedIn">
+  <a href="https://www.linkedin.com/in/gabriel-ferreira-de-souza/" title="LinkedIn">
   <img src="https://img.shields.io/badge/-Linkedin-0e76a8?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/gabriel-ferreira-de-souza/" alt="LinkedIn"/></a>
-  <a href="#" title="WhatsApp">
-  <img src="https://img.shields.io/badge/-WhatsApp-25d366?style=flat-square&labelColor=25d366&logo=whatsapp&logoColor=white&link=https://wa.me/11983741288" alt="WhatsApp"/></a>
-  <a href="#" title="Instagram">
+  <a href="https://www.instagram.com/gabrieltx23/?hl=pt-br" title="Instagram">
   <img src="https://img.shields.io/badge/-Instagram-DF0174?style=flat-square&labelColor=DF0174&logo=instagram&logoColor=white&link=https://www.instagram.com/gabrieltx23/?hl=pt-br" alt="Instagram"/></a>
 </p>
